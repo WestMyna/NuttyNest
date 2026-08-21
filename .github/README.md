@@ -1,4 +1,15 @@
-# NuttyNest · 松果小窝
+<p align="center">
+  <img src="https://raw.githubusercontent.com/WestMyna/NuttyNest/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" width="112" alt="NuttyNest 应用图标">
+</p>
+
+<h1 align="center">NuttyNest · 松果小窝</h1>
+
+<p align="center">
+  <a href="https://github.com/WestMyna/NuttyNest/releases/latest"><img src="https://img.shields.io/github/v/release/WestMyna/NuttyNest?style=flat-square&color=E9915A" alt="Latest release"></a>
+  <img src="https://img.shields.io/badge/Android-7.0%2B-79A96B?style=flat-square" alt="Android 7.0+">
+  <img src="https://img.shields.io/badge/Kotlin-2.4-A97A5B?style=flat-square" alt="Kotlin 2.4">
+  <img src="https://img.shields.io/badge/UI-Jetpack%20Compose-E7A56D?style=flat-square" alt="Jetpack Compose">
+</p>
 
 > 一只爱收纳的小松鼠，帮你把手机里的东西整理进小窝里。<br>
 > A warm, local-first Android organizer that helps keep your phone feeling like home.
