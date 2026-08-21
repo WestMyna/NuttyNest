@@ -1,12 +1,10 @@
-# Add project specific R8 rules here.
-# AGP will combine all keep rule files in src/main/keepRules to pass to R8
+# NuttyNest release keep rules
 #
-# For more details, see
-#   https://d.android.com/r/tools/r8/keep-rules
+# AGP 9 会把 src/main/keepRules 下的规则统一交给 R8。Room、Hilt、
+# WorkManager、Kotlin Serialization 与 Coil 均已携带自己的 consumer rules，
+# 不在这里重复保留它们，也不允许使用 com.nuttynest.** 这样的整包规则。
 
-# If your project uses WebView with JS, uncomment the following
-# and specify the fully qualified class name to the JavaScript interface
-# class:
-#-keepclassmembers class fqcn.of.javascript.interface.for.webview {
-#   public *;
-#}
+# 保留行号用于 mapping.txt 还原线上崩溃栈；源码文件名统一改为 SourceFile，
+# 避免暴露真实目录与文件名，同时不阻断类、方法的压缩和混淆。
+-keepattributes SourceFile,LineNumberTable
+-renamesourcefileattribute SourceFile

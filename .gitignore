@@ -15,3 +15,15 @@
 local.properties
 /docs
 example.jpeg
+
+# 设计原稿、Web 原型与本地辅助脚本不进入发布仓库
+/design/
+/web/
+/tools/
+/README.md
+
+# 发布签名与本地产物（绝不提交）
+/.release-secrets/
+/keystore.properties
+*.jks
+*.keystore

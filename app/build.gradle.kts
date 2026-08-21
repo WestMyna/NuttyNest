@@ -7,6 +7,17 @@ plugins {
     alias(libs.plugins.compose.screenshot)
 }
 
+val releaseKeystoreFile = providers.environmentVariable("NUTTYNEST_KEYSTORE_FILE")
+val releaseKeystorePassword = providers.environmentVariable("NUTTYNEST_KEYSTORE_PASSWORD")
+val releaseKeyAlias = providers.environmentVariable("NUTTYNEST_KEY_ALIAS")
+val releaseKeyPassword = providers.environmentVariable("NUTTYNEST_KEY_PASSWORD")
+val hasReleaseSigning = listOf(
+    releaseKeystoreFile,
+    releaseKeystorePassword,
+    releaseKeyAlias,
+    releaseKeyPassword,
+).all { it.isPresent }
+
 android {
     namespace = "com.nuttynest.storage"
     compileSdk {
@@ -18,7 +29,7 @@ android {
         minSdk = 24
         targetSdk = 37
         versionCode = 1
-        versionName = "1.0"
+        versionName = "1.0.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -40,10 +51,27 @@ android {
         }
     }
 
+    signingConfigs {
+        // 发布密钥只从本机/CI 环境变量读取，不进入源码仓库。
+        if (hasReleaseSigning) {
+            create("release") {
+                storeFile = file(releaseKeystoreFile.get())
+                storePassword = releaseKeystorePassword.get()
+                keyAlias = releaseKeyAlias.get()
+                keyPassword = releaseKeyPassword.get()
+            }
+        }
+    }
+
     buildTypes {
         release {
             optimization {
-                enable = false
+                // AGP 9 的统一优化入口：启用 R8 代码压缩、混淆、优化与资源收缩。
+                // 项目规则统一放在 src/main/keepRules，避免散落在构建脚本里。
+                enable = true
+            }
+            if (hasReleaseSigning) {
+                signingConfig = signingConfigs.getByName("release")
             }
         }
     }
