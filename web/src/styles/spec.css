@@ -1,0 +1,34 @@
+/**
+ * 标注模式。开启后为带 data-spec 的元素叠加虚线描边与角标，
+ * Android 同学可直接读出组件名与关键 dp 值。
+ * 由 stores/spec.ts 在 <html> 上切换 data-spec="on"。
+ */
+
+[data-spec='on'] [data-spec] {
+  position: relative;
+  outline: 1px dashed rgba(224, 82, 82, 0.55);
+  outline-offset: -1px;
+}
+
+[data-spec='on'] [data-spec]::after {
+  content: attr(data-spec);
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 900;
+  padding: 0 3px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 8px;
+  line-height: 11px;
+  font-weight: 600;
+  color: #fff;
+  background: rgba(224, 82, 82, 0.85);
+  border-radius: 0 0 3px 0;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+/* 标注模式下隐藏循环动画，避免量取时元素在动 */
+[data-spec='on'] .anim-loop {
+  animation-play-state: paused !important;
+}

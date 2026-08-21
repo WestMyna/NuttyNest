@@ -1,0 +1,608 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  本文件由 tools/gen_strings.py 从 web/src/i18n/en.ts 生成，不要手改。
+
+  §12.3 的语气规则：鼓励而非指责，第一人称是 Nutty，句子不超过 12 词。
+  禁用词：junk / garbage / trash / boost / speed up / optimize / accelerate /
+  warning / danger / critical —— 既跑偏品牌，也是 Play 政策的敏感词。
+
+  键必须与 values/strings.xml 完全一一对应，lint 的 MissingTranslation 会卡这一点。
+-->
+<resources>
+    <!-- Common -->
+    <string name="common_app_name">NuttyNest</string>
+    <string name="common_mascot">Nutty</string>
+    <string name="common_confirm">OK</string>
+    <string name="common_cancel">Cancel</string>
+    <string name="common_done">Done</string>
+    <string name="common_select_all">Select all</string>
+    <string name="row_more_detail">Details</string>
+    <string name="row_more_rename">Rename</string>
+    <string name="row_more_measure">Measure size</string>
+    <string name="snack_into_hollow">Tucked into the hollow</string>
+    <string name="snack_back_home">Back where it was</string>
+    <string name="common_deselect_all">Clear</string>
+    <string name="common_more">More</string>
+    <string name="common_delete">Into the hollow</string>
+
+    <!-- 批量栏里四个按钮共用一行，长词条会被截断（§12.4），这里给一组短的 -->
+    <string name="bulk_delete">Hollow</string>
+    <string name="common_delete_forever">Let it go</string>
+    <string name="common_move">Move</string>
+    <string name="common_copy">Copy</string>
+    <string name="common_share">Share</string>
+    <string name="common_rename">Rename</string>
+    <string name="common_detail">Details</string>
+
+    <!-- 出现在 72dp 的左滑块和行尾小胶囊里，只有一个词的位置；
+     「放回原处」的语气留给 snack_back_home 那条提示 -->
+    <string name="common_restore">Restore</string>
+    <string name="common_install">Install</string>
+    <string name="common_uninstall">Uninstall</string>
+    <string name="common_sort">Sort</string>
+    <string name="common_filter">Filter</string>
+    <string name="common_search">Search</string>
+    <string name="common_back">Back</string>
+    <string name="common_close">Close</string>
+    <string name="common_not_now">Not now</string>
+    <string name="common_go_enable">Turn it on</string>
+    <string name="common_undo">Undo</string>
+    <string name="common_all">All</string>
+    <string name="common_expand">Expand</string>
+    <string name="common_collapse">Collapse</string>
+    <string name="common_internal_storage">Internal storage</string>
+    <string name="common_selected_summary">%1$s selected · %2$s</string>
+    <string name="common_nothing_selected">Nothing picked yet</string>
+    <string name="common_size_of_count">%1$s items · %2$s</string>
+    <string name="common_loading">Nutty is looking…</string>
+    <plurals name="common_items">
+        <item quantity="one">%1$s item</item>
+        <item quantity="other">%1$s items</item>
+    </plurals>
+    <plurals name="common_selected_count">
+        <item quantity="one">%1$s selected</item>
+        <item quantity="other">%1$s selected</item>
+    </plurals>
+    <plurals name="common_files">
+        <item quantity="one">%1$s file</item>
+        <item quantity="other">%1$s files</item>
+    </plurals>
+    <plurals name="common_folders">
+        <item quantity="one">%1$s folder</item>
+        <item quantity="other">%1$s folders</item>
+    </plurals>
+    <plurals name="common_photos">
+        <item quantity="one">%1$s photo</item>
+        <item quantity="other">%1$s photos</item>
+    </plurals>
+    <plurals name="common_apps">
+        <item quantity="one">%1$s app</item>
+        <item quantity="other">%1$s apps</item>
+    </plurals>
+    <plurals name="common_days_left">
+        <item quantity="one">%1$s day left</item>
+        <item quantity="other">%1$s days left</item>
+    </plurals>
+
+    <!-- Bottom navigation (§12.2) -->
+    <string name="nav_nest">Nest</string>
+    <string name="nav_tidy">Tidy</string>
+    <string name="nav_pantry">Pantry</string>
+    <string name="nav_burrow">Burrow</string>
+
+    <!-- P-01 Nest home -->
+    <string name="nest_greeting_morning">Good morning</string>
+    <string name="nest_greeting_afternoon">Good afternoon</string>
+    <string name="nest_greeting_evening">Good evening</string>
+    <string name="nest_greeting_night">Still up?</string>
+    <string name="nest_greeting_sub">Nutty had a look around your nest</string>
+    <string name="nest_granary_room_left">Room left</string>
+    <string name="nest_granary_stored">%1$s / %2$s</string>
+    <string name="nest_granary_almost_full">Your nest is nearly full</string>
+    <string name="nest_scan_button">Take a look around</string>
+    <string name="nest_suggest_title">Nutty\'s Picks</string>
+    <string name="nest_suggest_more">More</string>
+    <string name="nest_suggest_apk_title">Found %1$d downloaded installer packages</string>
+    <string name="nest_suggest_apk_desc">They use %1$s. Review them before tidying up.</string>
+    <string name="nest_suggest_scan_title">Let Nutty get to know your nest</string>
+    <string name="nest_suggest_scan_desc">After a scan, this card will show suggestions based on your real files.</string>
+    <string name="nest_suggest_accept">Go ahead</string>
+    <string name="nest_suggest_review">I\'ll look first</string>
+    <string name="common_not_analyzed">Not analyzed</string>
+    <string name="common_permission_needed">Permission needed</string>
+    <string name="tidy_home_index_summary">Indexed %1$s</string>
+    <string name="tidy_home_index_sub">The local file index contains %1$s</string>
+    <string name="nest_entry_title">What shall we tidy</string>
+    <string name="nest_entry_all">See all</string>
+
+    <!-- P-02 Looking around -->
+    <string name="scan_title">Nutty is walking the nest</string>
+    <string name="scan_path">Peeking into %1$s</string>
+    <string name="scan_stop">Hold on</string>
+    <string name="scan_stop_confirm_title">Stop looking?</string>
+    <string name="scan_stop_confirm_desc">Nutty is halfway through. Stopping means starting over.</string>
+    <string name="scan_stop_confirm_ok">Stop</string>
+    <string name="scan_stop_confirm_cancel">Keep going</string>
+    <string name="scan_preparing">Getting ready to look around…</string>
+    <string name="scan_indexed">Indexed</string>
+    <string name="scan_failed_title">The scan could not finish</string>
+    <string name="scan_failed_desc">Something went wrong while reading files. Please try again.</string>
+    <string name="scan_permission_required">File access has not been granted yet. Grant access, then try again.</string>
+    <string name="common_retry">Try again</string>
+
+    <!-- P-03 Result -->
+    <string name="result_can_tidy">Nutty can tidy up</string>
+    <string name="result_encourage">Your nest will feel much airier</string>
+    <string name="result_indexed_title">Files indexed in this nest</string>
+    <string name="result_indexed_desc">They are now grouped in the local index and ready to browse or search.</string>
+    <string name="result_action">Into the hollow · %1$s</string>
+    <string name="result_empty_title">Your nest is already tidy</string>
+    <string name="result_empty_desc">Nutty has nothing to do</string>
+
+    <!-- P-04 Granary -->
+    <string name="storage_title">Granary</string>
+    <string name="storage_stored_of">Stored %1$s of %2$s</string>
+    <string name="storage_estimate">Nutty reckons %1$s can go</string>
+    <string name="storage_estimate_action">Have a look</string>
+    <string name="storage_indexed">Nutty has indexed %1$s of files</string>
+    <string name="storage_rescan_action">Scan again</string>
+    <string name="storage_unreachable">Out of Nutty\'s reach</string>
+    <string name="storage_unreachable_desc">The system and each app keep these tucked away. Nutty cannot open them, and it is best to leave them be.</string>
+
+    <!-- Categories -->
+    <string name="cat_image">Photos</string>
+    <string name="cat_video">Videos</string>
+    <string name="cat_audio">Audio</string>
+    <string name="cat_doc">Docs</string>
+    <string name="cat_apk">Packages</string>
+    <string name="cat_archive">Nut Sacks</string>
+    <string name="cat_app">Apps</string>
+    <string name="cat_other">Other</string>
+    <string name="category_filter_camera">Camera</string>
+    <string name="category_filter_screenshot">Screenshots</string>
+    <string name="category_filter_download">Downloads</string>
+    <string name="category_filter_wechat">WeChat</string>
+
+    <!-- P-05 Big Nuts -->
+    <string name="tidy_bigfile_title">Big Nuts</string>
+    <string name="tidy_bigfile_summary">%1$s big nuts, %2$s in all</string>
+    <plurals name="tidy_bigfile_count">
+        <item quantity="one">%1$s big nut</item>
+        <item quantity="other">%1$s big nuts</item>
+    </plurals>
+    <string name="tidy_bigfile_biggest">The biggest one is %1$s</string>
+    <string name="bigfile_filter_100">Over 100 MB</string>
+    <string name="bigfile_filter_500">Over 500 MB</string>
+    <string name="bigfile_filter_1024">Over 1 GB</string>
+    <string name="tidy_bigfile_empty_title">No oversized nuts</string>
+    <string name="tidy_bigfile_empty_desc">Everything here is small and neat</string>
+
+    <!-- P-06 Category list -->
+    <string name="pantry_group_today">Today</string>
+    <string name="pantry_group_week">This week</string>
+    <string name="pantry_group_month">This month</string>
+    <string name="pantry_group_earlier">Earlier</string>
+    <string name="pantry_group_last_year">Last year</string>
+    <string name="pantry_sub_camera">Camera</string>
+    <string name="pantry_sub_screenshot">Screenshots</string>
+    <string name="pantry_sub_download">Downloads</string>
+    <string name="pantry_sub_wechat">WeChat</string>
+    <string name="pantry_empty_title">This drawer is empty</string>
+    <string name="pantry_empty_desc">Try another drawer?</string>
+
+    <!-- P-07 Browse -->
+    <string name="pantry_browse_title">Pantry</string>
+    <string name="pantry_shortcut_download">Downloads</string>
+    <string name="pantry_shortcut_album">Photos</string>
+    <string name="pantry_shortcut_doc">Docs</string>
+    <string name="pantry_shortcut_wechat">WeChat</string>
+    <plurals name="pantry_folder_items">
+        <item quantity="one">%1$s item</item>
+        <item quantity="other">%1$s items</item>
+    </plurals>
+    <string name="pantry_locked_folder">Nutty cannot open this drawer</string>
+    <string name="pantry_new_folder">New folder</string>
+    <string name="pantry_new_folder_title">New folder</string>
+    <string name="pantry_new_folder_hint">Folder name</string>
+
+    <!-- P-08 Search -->
+    <string name="pantry_search_hint">Look for something…</string>
+    <string name="pantry_search_start_title">What are you looking for?</string>
+    <string name="pantry_search_start_desc">Enter a file name and Nutty will search the real local index.</string>
+    <string name="pantry_search_cancel">Cancel</string>
+    <string name="pantry_search_recent">Looked for lately</string>
+    <string name="pantry_search_clear">Clear</string>
+    <plurals name="pantry_search_found">
+        <item quantity="one">Found %1$s nut</item>
+        <item quantity="other">Found %1$s nuts</item>
+    </plurals>
+    <string name="pantry_search_filter_size">Size</string>
+    <string name="pantry_search_filter_time">Time</string>
+    <string name="pantry_search_empty_title">That nut is nowhere here</string>
+    <string name="pantry_search_empty_desc">Try another word?</string>
+
+    <!-- P-09 Move / copy target -->
+    <string name="pantry_move_title">Where shall these %1$s go</string>
+    <string name="pantry_copy_title">Where shall these %1$s be copied</string>
+    <string name="pantry_move_space">%1$s free · %2$s needed</string>
+    <string name="pantry_move_space_short">Not quite enough room, %1$s short</string>
+    <string name="pantry_move_confirm">Put them here</string>
+    <string name="pantry_copy_confirm">Copy here</string>
+    <string name="pantry_move_empty_title">No drawers in here yet</string>
+    <string name="pantry_move_empty_desc">Leaving them on this level works too</string>
+    <string name="pantry_conflict_title">Something here has the same name</string>
+    <string name="pantry_conflict_skip">Skip</string>
+    <string name="pantry_conflict_replace">Replace</string>
+    <string name="pantry_conflict_keep_both">Keep both</string>
+    <string name="pantry_conflict_remember">Do this every time</string>
+
+    <!-- P-10 Gift Boxes -->
+    <string name="tidy_apk_title">Gift Boxes</string>
+    <string name="tidy_apk_summary">%1$s gift boxes taking %2$s</string>
+    <string name="tidy_apk_summary_sub">%1$s of them are already opened</string>
+    <string name="tidy_apk_group_safe">Safe to let go</string>
+    <string name="tidy_apk_group_review">Your call</string>
+    <string name="tidy_apk_group_broken">Broken</string>
+
+    <!-- 状态标签与文件名同处一行，写全「Same version installed」会把文件名挤没（§12.4） -->
+    <string name="tidy_apk_tag_same">Same version</string>
+    <string name="tidy_apk_tag_newer">Newer installed</string>
+    <string name="tidy_apk_tag_not_installed">Not installed</string>
+    <string name="tidy_apk_tag_broken">Will not open</string>
+    <string name="tidy_apk_tag_archive_newer">Package is newer</string>
+    <string name="tidy_apk_tag_archive_older">Newer version installed</string>
+    <string name="tidy_apk_tag_unknown">Install status unknown</string>
+    <string name="tidy_apk_status_limited">This version can identify packages but cannot check whether they are installed</string>
+    <string name="tidy_apk_action">Let the safe ones go · %1$s</string>
+    <string name="tidy_apk_empty_title">No gift boxes waiting</string>
+    <string name="tidy_apk_empty_desc">Every one has been opened</string>
+    <string name="snack_install_unavailable">This package cannot be handed to the system installer right now</string>
+
+    <!-- P-11 Hibernating Friends -->
+    <string name="tidy_hibernate_title">Hibernating Friends</string>
+    <string name="tidy_hibernate_summary">%1$s friends are hibernating</string>
+    <string name="tidy_hibernate_summary_sub">They take %1$s together</string>
+    <string name="tidy_hibernate_group_deep">Fast asleep · over 90 days</string>
+    <string name="tidy_hibernate_group_light">Dozing · 30 to 89 days</string>
+    <string name="tidy_hibernate_group_occasional">Occasionally awake · 7 to 29 days</string>
+    <string name="tidy_hibernate_slept">%1$s days asleep</string>
+    <string name="tidy_hibernate_perm_title">Nutty needs a peek at usage history</string>
+    <string name="tidy_hibernate_perm_desc">That is how Nutty spots the sleepy ones</string>
+    <string name="tidy_hibernate_empty_title">No hibernating friends</string>
+    <string name="tidy_hibernate_empty_desc">Everyone has been active lately</string>
+    <string name="snack_uninstall_unavailable">The system uninstall screen could not be opened</string>
+
+    <!-- P-12 Twin Nuts -->
+    <string name="tidy_dup_title">Twin Nuts</string>
+    <string name="tidy_dup_smart_select">Pick for me</string>
+    <string name="tidy_dup_summary">I found %1$s sets of twins, %2$s to save</string>
+    <string name="tidy_dup_group_head">%1$s the same · %2$s each</string>
+    <string name="tidy_dup_keep_one">Keep at least one, yes?</string>
+    <string name="tidy_dup_badge_keep">Keep this one</string>
+    <string name="tidy_dup_tab_image">Photos</string>
+    <string name="tidy_dup_tab_video">Videos</string>
+    <string name="tidy_dup_tab_file">Files</string>
+    <string name="tidy_dup_empty_title">No twins in here</string>
+    <string name="tidy_dup_empty_desc">Everything is one of a kind</string>
+    <string name="analysis_preparing">Preparing on-device analysis…</string>
+    <string name="analysis_progress">Analyzed %1$s of %2$s</string>
+
+    <!-- P-13 Look-alikes -->
+    <string name="tidy_similar_title">Look-alikes</string>
+    <string name="tidy_similar_auto_select">Use my picks</string>
+    <string name="tidy_similar_level">How alike</string>
+    <string name="tidy_similar_strict">Strict</string>
+    <string name="tidy_similar_normal">Normal</string>
+    <string name="tidy_similar_loose">Loose</string>
+    <plurals name="tidy_similar_summary">
+        <item quantity="one">%1$s set of look-alikes</item>
+        <item quantity="other">%1$s sets of look-alikes</item>
+    </plurals>
+    <string name="tidy_similar_group_burst">Burst of %1$s · %2$s</string>
+    <string name="tidy_similar_reason_sharp">Sharpest</string>
+    <string name="tidy_similar_reason_res">Highest resolution</string>
+    <string name="tidy_similar_reason_smile">Someone is smiling</string>
+    <string name="tidy_similar_compare">Compare them</string>
+    <string name="tidy_similar_compare_title">Photo comparison</string>
+    <string name="tidy_similar_empty_title">No look-alikes</string>
+    <string name="tidy_similar_empty_desc">Every shot is one of a kind</string>
+
+    <!-- P-14 Empty Shells / Drawers -->
+    <string name="tidy_empty_title">Empty Shells</string>
+    <string name="tidy_empty_tab_file">Empty Shells</string>
+    <string name="tidy_empty_tab_dir">Empty Drawers</string>
+    <string name="tidy_empty_summary">%1$s of these are hollow inside</string>
+    <string name="tidy_empty_dir_summary">%1$s drawers hold nothing at all</string>
+    <string name="tidy_empty_zero_byte">0 bytes</string>
+    <string name="tidy_empty_nested">%1$s more empty drawers inside</string>
+    <string name="tidy_empty_none_title">No empty shells</string>
+    <string name="tidy_empty_none_desc">Every nut here is full</string>
+
+    <!-- P-15 Delivery Boxes -->
+    <string name="tidy_download_title">Delivery Boxes</string>
+    <string name="tidy_download_summary">%1$s boxes by the door taking %2$s</string>
+    <string name="tidy_download_group_old">Suggested · over 90 days</string>
+    <string name="tidy_download_group_installed">Sitting a while · 30 to 89 days</string>
+    <string name="tidy_download_group_recent">Just arrived</string>
+    <string name="tidy_download_from">From %1$s</string>
+    <string name="tidy_download_location">In %1$s</string>
+    <string name="tidy_download_kept_days">Here for %1$s days</string>
+    <string name="tidy_download_empty_title">The doorstep is clear</string>
+    <string name="tidy_download_empty_desc">No parcels piling up</string>
+
+    <!-- P-16 Tree Hollow -->
+    <string name="burrow_hollow_title">Tree Hollow</string>
+    <string name="burrow_hollow_empty_all">Empty it</string>
+    <string name="burrow_hollow_summary">%1$s things in the hollow, %2$s</string>
+    <string name="burrow_hollow_auto_clear">They drift away after 30 days</string>
+    <string name="burrow_hollow_deleted_at">Dropped in %1$s</string>
+    <string name="burrow_hollow_origin">Came from %1$s</string>
+    <plurals name="burrow_hollow_expire_days">
+        <item quantity="one">%1$s day left</item>
+        <item quantity="other">%1$s days left</item>
+    </plurals>
+    <string name="burrow_hollow_empty_title">The hollow is empty</string>
+    <string name="burrow_hollow_empty_desc">Whatever you let go lands here first</string>
+    <string name="burrow_hollow_purge_title">Empty the whole hollow?</string>
+    <string name="burrow_hollow_purge_desc">These will be gone for good. Still want to?</string>
+
+    <!-- P-17 Nutty's Picks -->
+    <string name="nest_picks_title">Nutty\'s Picks</string>
+    <string name="nest_picks_summary">I picked %1$s things, %2$s to save</string>
+    <string name="nest_picks_reason">Why I picked this</string>
+    <string name="nest_picks_safe">Safe to let go</string>
+    <string name="nest_picks_review">Have a look first</string>
+    <string name="nest_picks_do_all">Do it all · %1$s</string>
+    <string name="nest_picks_ignore">Stop suggesting this</string>
+    <string name="nest_picks_empty_title">No tips right now</string>
+    <string name="nest_picks_empty_desc">The nest looks tidy, Nutty is off for a nap</string>
+    <string name="pick_reason_apk">Already installed, the box can go</string>
+    <string name="pick_reason_dup">One copy of each is plenty</string>
+    <string name="pick_reason_download">Sat by the door for three months</string>
+    <string name="pick_reason_hibernate">Long unopened, but your things may be inside</string>
+    <string name="pick_reason_bigfile">Big, though you might still want them</string>
+    <string name="pick_reason_empty">There is nothing inside, so these are safe to clear</string>
+
+    <!-- P-18 Trend -->
+    <string name="burrow_trend_title">How your nest grew</string>
+    <string name="burrow_trend_range_week">Last 7 days</string>
+    <string name="burrow_trend_range_month">Last 30 days</string>
+    <string name="burrow_trend_range_quarter">Last 90 days</string>
+    <string name="burrow_trend_delta_up">%1$s more than last week</string>
+    <string name="burrow_trend_delta_down">%1$s less than last week</string>
+    <string name="burrow_trend_forecast">At this pace your nest fills in %1$s days</string>
+    <string name="burrow_trend_grower">Growing fastest</string>
+    <string name="burrow_trend_delta_range_up">Stored %1$s more in this period</string>
+    <string name="burrow_trend_delta_range_down">Tidied away %1$s in this period</string>
+    <string name="burrow_trend_forecast_stable">At the current pace, your nest is not expected to fill up</string>
+    <string name="burrow_trend_insufficient_title">Nutty has only just started keeping track</string>
+    <string name="burrow_trend_insufficient_desc">Come back after at least 3 days to see the real trend.</string>
+
+    <!-- P-19 App usage -->
+    <string name="tidy_appusage_title">Who takes the most</string>
+    <string name="tidy_appusage_summary">%1$s apps take %2$s together</string>
+    <string name="tidy_appusage_app">The app itself</string>
+    <string name="tidy_appusage_data">Things it saved</string>
+    <string name="tidy_appusage_cache">Crumbs</string>
+    <string name="tidy_appusage_clear_cache">Sweep the crumbs</string>
+    <string name="tidy_appusage_open_settings">Open in settings</string>
+    <string name="tidy_appusage_empty_title">Nothing counted yet</string>
+    <string name="tidy_appusage_empty_desc">Nutty found no apps to measure</string>
+    <string name="tidy_appusage_perm_title">Turn on usage access to measure apps</string>
+    <string name="tidy_appusage_perm_desc">The data stays on this device and is never uploaded</string>
+    <string name="tidy_appusage_last_used">Last opened: %1$s</string>
+
+    <!-- P-20 Nut Sacks -->
+    <string name="pantry_archive_title">Nut Sacks</string>
+    <string name="pantry_archive_summary">%1$s sacks, %2$s in all</string>
+    <string name="pantry_archive_extract">Open it up</string>
+    <string name="pantry_archive_extract_here">Open right here</string>
+    <string name="pantry_archive_extract_new">Open into a new drawer</string>
+    <string name="pantry_archive_create">Pack a sack</string>
+    <string name="pantry_archive_encrypted">Locked</string>
+    <string name="pantry_archive_password_hint">Enter password</string>
+    <string name="pantry_archive_password_title">This sack is locked</string>
+    <string name="pantry_archive_password_desc">Enter the password for “%1$s” to open it</string>
+    <string name="pantry_archive_password_required">A password is required to open this archive</string>
+    <string name="pantry_archive_password_wrong">That password did not work. The archive was not changed.</string>
+    <string name="pantry_archive_pack_options">Tie up the nut sack</string>
+    <string name="pantry_archive_pack_selected">%1$s files selected</string>
+    <string name="pantry_archive_pack_format">Format</string>
+    <string name="pantry_archive_pack_compression">Compression</string>
+    <string name="pantry_archive_pack_fast">Faster</string>
+    <string name="pantry_archive_pack_balanced">Balanced</string>
+    <string name="pantry_archive_pack_smallest">Smaller</string>
+    <string name="pantry_archive_pack_password_optional">Password (optional, AES-256)</string>
+    <string name="pantry_archive_pack_password_empty">Leave blank for no encryption</string>
+    <string name="pantry_archive_pack_7z_no_password">Encrypted 7Z creation is unavailable. Choose ZIP if you need a password.</string>
+    <string name="pantry_archive_pack_choose_destination">Choose where to save</string>
+    <string name="pantry_archive_pack_success">%1$s files packed into a nut sack</string>
+    <string name="pantry_archive_pack_read_failed">A file could not be read, so the sack was not kept</string>
+    <string name="pantry_archive_pack_unsupported">This packing combination is not supported</string>
+    <string name="pantry_archive_extract_confirm_desc">It will be opened into a new “%1$s” folder beside the archive. The archive stays in place.</string>
+    <string name="pantry_archive_extract_success">%1$s items opened into a new folder</string>
+    <string name="pantry_archive_extract_permission">Grant access to the archive’s folder before opening it here</string>
+    <string name="pantry_archive_extract_space">There is not enough free space to open this archive</string>
+    <string name="pantry_archive_extract_unsupported">This archive cannot be opened safely yet. Nothing was changed.</string>
+    <string name="pantry_archive_contents_title">Inside “%1$s”</string>
+    <string name="pantry_archive_contents_empty">There are no entries to show in this archive</string>
+    <string name="pantry_archive_contents_truncated">This archive is large; showing the first %1$s entries</string>
+    <string name="pantry_archive_entry_folder">Folder</string>
+    <string name="pantry_archive_extract_all">Open all into a new drawer</string>
+    <plurals name="pantry_archive_entries">
+        <item quantity="one">%1$s thing inside</item>
+        <item quantity="other">%1$s things inside</item>
+    </plurals>
+    <string name="pantry_archive_empty_title">No nut sacks yet</string>
+    <string name="pantry_archive_empty_desc">Anything you pack up shows up here</string>
+
+    <!-- P-21 Secret Hollow -->
+    <string name="burrow_secret_title">Secret Hollow</string>
+    <string name="burrow_secret_hint">Enter your 6 digits</string>
+    <string name="burrow_secret_wrong">Not quite, try again</string>
+    <string name="burrow_secret_fingerprint">Use fingerprint</string>
+    <string name="burrow_secret_move_in">Move in</string>
+    <string name="burrow_secret_move_out_one">Move out to a folder</string>
+    <string name="burrow_secret_item_summary">%1$s · %2$s</string>
+    <string name="burrow_secret_item_added">Added %1$s</string>
+    <string name="burrow_secret_item_unknown_type">Unknown type</string>
+    <string name="burrow_secret_empty_title">The secret hollow is empty</string>
+    <string name="burrow_secret_empty_desc">Only you can see this place</string>
+    <string name="burrow_secret_setup_title">Give your hollow a key</string>
+    <string name="burrow_secret_setup_desc">Create a separate 6-digit PIN. Your PIN and files stay only on this device.</string>
+    <string name="burrow_secret_setup_warning">Remember this PIN: it cannot be recovered. Uninstalling the app also removes everything in the hollow.</string>
+    <string name="burrow_secret_setup_action">I understand — create a PIN</string>
+    <string name="burrow_secret_setup_create">Enter a new 6-digit PIN</string>
+    <string name="burrow_secret_setup_confirm">Enter it again to confirm</string>
+    <string name="burrow_secret_setup_mismatch">Those did not match. Create the PIN again.</string>
+    <string name="burrow_secret_wrong_remaining">Wrong PIN. %1$s attempts remaining</string>
+    <string name="burrow_secret_locked_wait">Too many attempts. Try again shortly.</string>
+    <string name="burrow_secret_locked_seconds">Wait %1$s seconds</string>
+    <string name="burrow_secret_biometric_title">Open Secret Hollow</string>
+    <string name="burrow_secret_biometric_unavailable">Biometrics are unavailable. Enter your PIN instead.</string>
+    <string name="burrow_secret_move_out_count">Move out %1$s items</string>
+    <string name="burrow_secret_import_success">%1$s items encrypted and moved into Secret Hollow</string>
+    <string name="burrow_secret_import_retained">%1$s items encrypted; %2$s originals could not be removed automatically, so please check them</string>
+    <string name="burrow_secret_move_out_success">%1$s items decrypted and moved out of Secret Hollow</string>
+
+    <!-- P-22 Permission -->
+    <string name="perm_title">Nutty would like to see your nest</string>
+    <string name="perm_desc">To tidy up, Nutty needs to know what is inside</string>
+    <string name="perm_promise_1">Everything stays on your phone</string>
+    <string name="perm_promise_2">Only sizes and names, never contents</string>
+    <string name="perm_promise_3">You can turn this off any time</string>
+    <string name="perm_why">Why is this needed?</string>
+    <string name="perm_why_detail">Nutty reads each file size, type and date to work out what can go. All of it happens on your phone.</string>
+    <string name="perm_partial">Pick a few folders instead</string>
+    <string name="perm_saf_title">Choose a folder for Nutty</string>
+    <string name="perm_saf_desc">Nutty will only look inside the folder you pick</string>
+    <string name="perm_granted_title">Ready to start tidying</string>
+    <string name="perm_granted_desc">Access is active. You can return here to review it any time.</string>
+    <string name="perm_grant_failed">Access was not granted. Please try again.</string>
+
+    <!-- P-23 Onboarding -->
+    <string name="onboard_1_title">Hello, I am Nutty</string>
+    <string name="onboard_1_desc">I look after the little nest inside your phone</string>
+    <string name="onboard_2_title">Photos, videos, files</string>
+    <string name="onboard_2_desc">I tuck them all into the right drawers</string>
+    <string name="onboard_3_title">Twins and forgotten things</string>
+    <string name="onboard_3_desc">I show them to you. Letting go is your call</string>
+    <string name="onboard_next">Next</string>
+    <string name="onboard_start">Let\'s begin</string>
+    <string name="onboard_permission_action">Continue to access setup</string>
+    <string name="onboard_skip">Skip</string>
+    <string name="onboard_save_failed">Could not save your choice. Please try again.</string>
+
+    <!-- P-24 Tidy home (tab root) -->
+    <string name="tidy_home_summary">There is %1$s to tidy up</string>
+    <plurals name="tidy_home_summary_sub">
+        <item quantity="one">Nutty found something in %1$s spot</item>
+        <item quantity="other">Nutty found something in %1$s spots</item>
+    </plurals>
+    <string name="tidy_home_sec_main">Start here</string>
+    <string name="tidy_home_sec_more">While you are here</string>
+
+    <!-- P-25 Pantry home (tab root) -->
+    <string name="pantry_home_sec_type">By type</string>
+    <string name="pantry_home_sec_other">Other ways to look</string>
+    <string name="pantry_home_browse">Drawer by drawer</string>
+    <string name="pantry_home_archive">Manage Nut Sacks</string>
+    <string name="pantry_archive_formats">ZIP / 7Z archives</string>
+
+    <!-- P-26 Burrow home (tab root) -->
+    <string name="burrow_home_sec_keep">Nutty keeps these</string>
+    <string name="burrow_home_hollow_summary">%1$s · %2$s</string>
+    <string name="burrow_home_sec_settings">Nest settings</string>
+    <string name="burrow_home_sec_about">About</string>
+    <string name="burrow_home_secret_locked">Locked</string>
+    <string name="burrow_home_trend">Nest changes</string>
+    <string name="burrow_home_trend_delta">+%1$s this week</string>
+    <string name="burrow_home_font">Text size</string>
+    <string name="burrow_home_font_small">Small</string>
+    <string name="burrow_home_font_standard">Standard</string>
+    <string name="burrow_home_font_large">Large</string>
+    <string name="burrow_home_theme">Look</string>
+    <string name="burrow_home_theme_system">Follow system</string>
+    <string name="burrow_home_theme_light">Light</string>
+    <string name="burrow_home_theme_dark">Dark</string>
+    <string name="burrow_home_language">Language</string>
+    <string name="burrow_home_language_zh">简体中文</string>
+    <string name="burrow_home_language_en">English</string>
+    <string name="burrow_home_language_system">Follow system</string>
+    <string name="burrow_home_reduce_motion">Fewer animations</string>
+    <string name="burrow_home_permission">What Nutty can see</string>
+    <string name="burrow_home_about">About Nutty</string>
+    <string name="burrow_home_about_desc">NuttyNest scans, sorts and analyses files on this device. File contents are never uploaded, and you always choose what to tidy.</string>
+    <string name="burrow_home_version">Version %1$s</string>
+
+    <!-- Dialogs / Snackbar -->
+    <string name="dialog_delete_title">Into the hollow?</string>
+    <string name="dialog_delete_desc">%1$s things rest in the hollow. You have 30 days to fetch them back</string>
+    <string name="dialog_delete_forever_title">Let it go?</string>
+    <string name="dialog_delete_forever_desc">These will be gone for good. Still want to?</string>
+    <string name="snack_deleted">%1$s things landed in the hollow</string>
+    <string name="snack_restored">%1$s things are back</string>
+    <string name="snack_purged">Permanently removed %1$s items</string>
+    <string name="snack_operation_failed">The operation could not be completed. Please try again.</string>
+    <string name="snack_no_app_to_open">No app is available to open this file.</string>
+    <string name="snack_renamed">Name updated</string>
+    <string name="snack_invalid_name">That name cannot be used.</string>
+    <string name="snack_name_conflict">An item with that name already exists here.</string>
+    <string name="snack_transfer_done">Completed %1$s items</string>
+    <string name="snack_transfer_partial">Completed %1$s items, skipped %2$s</string>
+    <string name="snack_transfer_with_failures">Completed %1$s, skipped %2$s, failed %3$s</string>
+    <string name="snack_folder_created">Folder created</string>
+    <string name="snack_transfer_cancelled">Cancelled. Completed items were kept.</string>
+    <string name="transfer_progress_title">Processing %1$s</string>
+    <string name="transfer_progress_items">Completed %1$s of %2$s</string>
+    <string name="common_open">Open</string>
+    <string name="snack_moved">All moved</string>
+    <string name="snack_copied">All copied</string>
+    <string name="snack_cache_cleared">Crumbs swept away</string>
+
+    <!-- Empty states -->
+    <string name="empty_error_title">Something went sideways</string>
+    <string name="empty_error_desc">Nutty tripped over its own tail</string>
+    <string name="empty_error_action">Try again</string>
+
+    <!-- Accessibility -->
+    <string name="a11y_nav_nest">Nest, tab 1 of 4</string>
+    <string name="a11y_nav_tidy">Tidy, tab 2 of 4</string>
+    <string name="a11y_nav_pantry">Pantry, tab 3 of 4</string>
+    <string name="a11y_nav_burrow">Burrow, tab 4 of 4</string>
+    <string name="a11y_back">Go back</string>
+    <string name="a11y_back_to_top">Back to top</string>
+    <string name="a11y_more_actions">More actions</string>
+    <string name="a11y_checkbox_checked">Selected</string>
+    <string name="a11y_checkbox_unchecked">Not selected</string>
+    <string name="a11y_granary">%1$s used of %2$s</string>
+    <string name="a11y_mascot">Nutty</string>
+
+    <!-- 以下不来自 web 字典：App 名与骨架期自检面板 -->
+    <string name="app_name">NuttyNest</string>
+    <string name="burrow_skeleton_title">Skeleton check</string>
+    <string name="burrow_theme_label">Theme</string>
+    <string name="burrow_theme_system">Follow system</string>
+    <string name="burrow_theme_light">Light</string>
+    <string name="burrow_theme_dark">Dark</string>
+    <string name="burrow_language_label">Language</string>
+    <string name="burrow_language_system">Follow system</string>
+    <string name="burrow_language_zh">简体中文</string>
+    <string name="burrow_language_en">English</string>
+    <string name="burrow_motion_label">Reduce motion</string>
+    <string name="burrow_capability_label">What this build can do</string>
+    <string name="burrow_capability_market">Channel: %1$s</string>
+    <string name="burrow_capability_arbitrary_dir">Can browse any folder</string>
+    <string name="burrow_capability_android_data">Can read Android/data</string>
+    <string name="burrow_capability_silent_delete">Deletes without a system prompt</string>
+    <string name="burrow_capacity_sample">Capacity layout sample</string>
+    <string name="tidy_placeholder_title">Nothing tidied yet</string>
+    <string name="tidy_placeholder_desc">Big Nuts and Twin Nuts will live here</string>
+    <string name="pantry_placeholder_title">The pantry is empty</string>
+    <string name="pantry_placeholder_desc">Categories, folders and search go on this shelf</string>
+    <string name="burrow_placeholder_title">The burrow is still being dug</string>
+    <string name="burrow_placeholder_desc">Tree Hollow, Secret Hollow and settings live here</string>
+    <string name="scan_notification_channel">Nest scan</string>
+    <string name="scan_notification_title">Nutty is looking around</string>
+    <string name="scan_notification_desc">Building the local file index for your real storage summary</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  纯 Compose 应用，这个主题只负责窗口本身：无 ActionBar、边到边、首帧背景。
+  界面配色全在 NuttyNestTheme 里，不要往这里加 colorPrimary 之类。
+
+  必须继承 AppCompat 主题：§12.8 的应用内语言切换要求 Activity 是
+  AppCompatActivity（AppCompatDelegate 只有在 delegate 建过之后才认得
+  application context，否则 setApplicationLocales 是静默空操作）。
+  用 DayNight 变体，深浅色首帧背景交给 values-night/colors.xml。
+-->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.NuttyNest" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/window_background</item>
+        <!-- enableEdgeToEdge() 会接管系统栏，这里先声明成透明避免首帧跳动 -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <!-- 27 以下没有刘海屏，属性被忽略即可，不值得为它多开一份 values-v27 -->
+        <item name="android:windowLayoutInDisplayCutoutMode" tools:targetApi="o_mr1">
+            shortEdges
+        </item>
+    </style>
+</resources>

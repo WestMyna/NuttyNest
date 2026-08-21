@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  国内版独有的权限，PRD §6.2。
+  国内应用商店普遍允许这三项，Play 则不接受，所以隔离在这个 flavor 里。
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- 全盘文件遍历、任意目录删除移动 -->
+    <uses-permission
+        android:name="android.permission.MANAGE_EXTERNAL_STORAGE"
+        tools:ignore="ScopedStorage" />
+
+    <!--
+      APK 安装状态判定、应用列表。
+      lint 建议改用 <queries>，那是针对 Play 的合规要求 —— gp flavor 已经这么做了。
+      国内版要给任意 APK 判断「是否已安装、版本谁新」，只能全量查询。
+    -->
+    <uses-permission
+        android:name="android.permission.QUERY_ALL_PACKAGES"
+        tools:ignore="QueryAllPackagesPermission" />
+
+    <!-- 发起卸载 -->
+    <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES" />
+
+</manifest>

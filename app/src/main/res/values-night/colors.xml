@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- §3.5 的 background，暖褐而非纯黑。必须与 Color.kt 的 DarkBackground 一致，
+         否则冷启动时窗口底色与 Compose 背景不同会闪一下 -->
+    <color name="window_background">#2C2421</color>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  只放 Compose 之外还需要的色值。界面配色一律走
+  core/designsystem/theme/Color.kt，不要往这里加。
+-->
+<resources>
+    <!-- CreamBase，UI_DESIGN §3.1。冷启动首帧靠它避免白闪 -->
+    <color name="window_background">#FFF8EE</color>
+</resources>

@@ -1,0 +1,103 @@
+/**
+ * §4 字体与字阶。
+ *
+ * §12.5 字体回落策略：Nunito 只用于数字与容量，中文/英文正文都回落系统字体。
+ * 因此 --ff-base 不含 Nunito，只有 .num 类才切到 Nunito。
+ */
+
+:root {
+  --ff-base: -apple-system, BlinkMacSystemFont, 'HarmonyOS Sans SC', 'PingFang SC',
+    'Microsoft YaHei', Roboto, 'Helvetica Neue', sans-serif;
+  --ff-num: 'Nunito', var(--ff-base);
+
+  /* §4.3 应用内字号档位倍率，由 stores/fontScale.ts 写在 <html> 上。
+     字阶一律 calc(标准值 * var(--fs))，组件里不许再出现裸 px 字号 */
+  --fs: 1;
+}
+
+/* §4.2 字阶。大字档比初版各降 2-4sp，正文档不动 */
+.t-d1 {
+  font-size: calc(36px * var(--fs));
+  line-height: calc(44px * var(--fs));
+  font-weight: 800;
+}
+.t-d2 {
+  font-size: calc(28px * var(--fs));
+  line-height: calc(36px * var(--fs));
+  font-weight: 800;
+}
+.t-h1 {
+  font-size: calc(22px * var(--fs));
+  line-height: calc(30px * var(--fs));
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+.t-h2 {
+  font-size: calc(18px * var(--fs));
+  line-height: calc(26px * var(--fs));
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+.t-t1 {
+  font-size: calc(16px * var(--fs));
+  line-height: calc(24px * var(--fs));
+  font-weight: 600;
+}
+.t-t2 {
+  font-size: calc(14px * var(--fs));
+  line-height: calc(22px * var(--fs));
+  font-weight: 400;
+}
+.t-c1 {
+  font-size: calc(12px * var(--fs));
+  line-height: calc(18px * var(--fs));
+  font-weight: 400;
+}
+.t-c2 {
+  font-size: calc(10px * var(--fs));
+  line-height: calc(14px * var(--fs));
+  font-weight: 600;
+}
+
+/**
+ * 数字专用。§12.5：Nunito ExtraBold 视觉重量强于中文 Bold，
+ * 中文标题同排的数字降一档到 SemiBold，由使用方通过 .num--semi 指定。
+ */
+.num {
+  font-family: var(--ff-num);
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: 'tnum';
+}
+.num--semi {
+  font-weight: 600;
+}
+
+/* 通用文本截断 */
+/* 单行文本一律锁成一个行高的高度。中英混排时行盒会被字体各自的
+   ascent/descent 撑高（同一行里的苹方和 Nunito 半行距不等），一行多出 0.5px，
+   六行列表就能漂出 4px —— Compose 的行盒是死的 lineHeight，这里对齐它 */
+.ellipsis {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  min-width: 0;
+  height: 1lh;
+}
+.ellipsis-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* 语义色文字 */
+.fg-muted {
+  color: var(--c-on-surface-variant);
+}
+.fg-primary {
+  color: var(--c-primary);
+}
+.fg-danger {
+  color: var(--c-error);
+}

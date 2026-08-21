@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Play 版，PRD §6.2。
+
+  刻意不声明 MANAGE_EXTERNAL_STORAGE 与 QUERY_ALL_PACKAGES：
+  - 目录访问改走 SAF 的 ACTION_OPEN_DOCUMENT_TREE，引导用户授权根目录但不强制
+  - 删除媒体走 MediaStore.createDeleteRequest()，API 30+ 批量一次弹窗
+  - 包查询用下面的 <queries> 精确声明，而不是全量查询
+
+  §6.3 的能力矩阵里，Play 版被降级的功能都要通过 CapabilityFlags 查询后
+  隐藏或改文案，不允许直接崩或者留个点不动的入口。
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <queries>
+        <!-- 判断 APK 文件能否安装、是否已安装同包名应用 -->
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:mimeType="application/vnd.android.package-archive" />
+        </intent>
+
+        <!-- 打开用户点击的文件，交给系统里能处理该类型的应用 -->
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:mimeType="*/*" />
+        </intent>
+
+        <!-- 分享 -->
+        <intent>
+            <action android:name="android.intent.action.SEND" />
+            <data android:mimeType="*/*" />
+        </intent>
+
+        <!-- 桌面启动器，用于「不常用 App」列出用户可见的应用 -->
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+    </queries>
+
+</manifest>

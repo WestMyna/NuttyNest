@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  §12.1：只做简体中文与英文。中文同时是兜底语言。
+  声明它之后，Android 13+ 会在系统设置里给本应用单独的语言项，
+  androidx.appcompat 也据此在 13 以下提供兼容实现。
+-->
+<locale-config xmlns:android="http://schemas.android.com/apk/res/android">
+    <locale android:name="zh-CN" />
+    <locale android:name="en" />
+</locale-config>

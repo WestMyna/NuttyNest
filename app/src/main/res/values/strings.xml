@@ -1,0 +1,590 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  本文件由 tools/gen_strings.py 从 web/src/i18n/zh-CN.ts 生成，不要手改。
+  改文案请改 web 侧字典再重跑脚本，否则原型与 App 会漂。
+
+  简体中文同时是兜底语言（§12.1 刻意放在 values/ 而不是 values-zh/，
+  这样任何没覆盖到的 locale 回落成中文而不是空串）。
+
+  §12.7 命名规范：{page}_{element}_{semantic}，全小写下划线。
+  跨页复用的走 common_ 前缀，contentDescription 走 a11y_ 前缀。
+-->
+<resources>
+    <!-- 通用 -->
+    <string name="common_app_name">松果小窝</string>
+    <string name="common_mascot">小松</string>
+    <string name="common_confirm">好</string>
+    <string name="common_cancel">取消</string>
+    <string name="common_done">完成</string>
+    <string name="common_select_all">全选</string>
+    <string name="row_more_detail">看看详情</string>
+    <string name="row_more_rename">换个名字</string>
+    <string name="row_more_measure">算一下多大</string>
+    <string name="snack_into_hollow">已经送进树洞啦</string>
+    <string name="snack_back_home">已经放回原处啦</string>
+    <string name="common_deselect_all">取消全选</string>
+    <string name="common_more">更多</string>
+    <string name="common_delete">送进树洞</string>
+
+    <!-- 批量栏里四个按钮共用一行，长词条会被截断（§12.4），这里给一组短的 -->
+    <string name="bulk_delete">送进树洞</string>
+    <string name="common_delete_forever">让它随风去吧</string>
+    <string name="common_move">移动</string>
+    <string name="common_copy">复制</string>
+    <string name="common_share">分享</string>
+    <string name="common_rename">改名字</string>
+    <string name="common_detail">看看详情</string>
+    <string name="common_restore">还原</string>
+    <string name="common_install">装上</string>
+    <string name="common_uninstall">卸载</string>
+    <string name="common_sort">排序</string>
+    <string name="common_filter">筛选</string>
+    <string name="common_search">找找看</string>
+    <string name="common_back">返回</string>
+    <string name="common_close">关闭</string>
+    <string name="common_not_now">先不用</string>
+    <string name="common_go_enable">去开启</string>
+    <string name="common_undo">撤回</string>
+    <string name="common_all">全部</string>
+    <string name="common_expand">展开</string>
+    <string name="common_collapse">收起</string>
+    <string name="common_internal_storage">内部存储</string>
+    <string name="common_selected_summary">已选 %1$s · %2$s</string>
+    <string name="common_nothing_selected">还没选东西</string>
+    <string name="common_size_of_count">%1$s 个 · %2$s</string>
+    <string name="common_loading">小松正在看…</string>
+    <plurals name="common_items">
+        <item quantity="other">%1$s 项</item>
+    </plurals>
+    <plurals name="common_selected_count">
+        <item quantity="other">已选 %1$s 项</item>
+    </plurals>
+    <plurals name="common_files">
+        <item quantity="other">%1$s 个文件</item>
+    </plurals>
+    <plurals name="common_folders">
+        <item quantity="other">%1$s 个文件夹</item>
+    </plurals>
+    <plurals name="common_photos">
+        <item quantity="other">%1$s 张照片</item>
+    </plurals>
+    <plurals name="common_apps">
+        <item quantity="other">%1$s 个应用</item>
+    </plurals>
+    <plurals name="common_days_left">
+        <item quantity="other">还有 %1$s 天</item>
+    </plurals>
+
+    <!-- 底部导航（§12.2） -->
+    <string name="nav_nest">小窝</string>
+    <string name="nav_tidy">整理</string>
+    <string name="nav_pantry">储藏室</string>
+    <string name="nav_burrow">松鼠洞</string>
+
+    <!-- P-01 小窝首页 -->
+    <string name="nest_greeting_morning">早上好呀</string>
+    <string name="nest_greeting_afternoon">下午好呀</string>
+    <string name="nest_greeting_evening">晚上好呀</string>
+    <string name="nest_greeting_night">这么晚还没睡呀</string>
+    <string name="nest_greeting_sub">小松帮你看了看小窝</string>
+    <string name="nest_granary_room_left">还能放下</string>
+    <string name="nest_granary_stored">%1$s / %2$s</string>
+    <string name="nest_granary_almost_full">小窝快满啦</string>
+    <string name="nest_scan_button">帮我转一圈看看</string>
+    <string name="nest_suggest_title">小松的建议</string>
+    <string name="nest_suggest_more">更多</string>
+    <string name="nest_suggest_apk_title">发现 %1$d 个已经下载的安装包</string>
+    <string name="nest_suggest_apk_desc">一共占用 %1$s，确认不需要后再整理</string>
+    <string name="nest_suggest_scan_title">先带小松认识一下你的小窝</string>
+    <string name="nest_suggest_scan_desc">完成巡视后，这里会显示基于真实文件的整理建议</string>
+    <string name="nest_suggest_accept">好，交给你</string>
+    <string name="nest_suggest_review">我自己看看</string>
+    <string name="common_not_analyzed">待分析</string>
+    <string name="common_permission_needed">需要授权</string>
+    <string name="tidy_home_index_summary">已认识 %1$s</string>
+    <string name="tidy_home_index_sub">本地文件索引共 %1$s</string>
+    <string name="nest_entry_title">想整理点什么</string>
+    <string name="nest_entry_all">全部功能</string>
+
+    <!-- P-02 巡视中 -->
+    <string name="scan_title">小松正在小窝里转</string>
+    <string name="scan_path">正在看看 %1$s</string>
+    <string name="scan_stop">先停一下</string>
+    <string name="scan_stop_confirm_title">要停下吗</string>
+    <string name="scan_stop_confirm_desc">小松才看了一半，停下就要重新来过啦</string>
+    <string name="scan_stop_confirm_ok">停下吧</string>
+    <string name="scan_stop_confirm_cancel">继续看</string>
+    <string name="scan_preparing">正在准备巡视…</string>
+    <string name="scan_indexed">已经认识</string>
+    <string name="scan_failed_title">这次没能巡视完</string>
+    <string name="scan_failed_desc">读取文件时遇到了问题，可以稍后再试一次。</string>
+    <string name="scan_permission_required">还没有足够的文件访问权限，请先授权后重试。</string>
+    <string name="common_retry">再试一次</string>
+
+    <!-- P-03 巡视结果 -->
+    <string name="result_can_tidy">可以整理出</string>
+    <string name="result_encourage">小窝会清爽很多哦～</string>
+    <string name="result_indexed_title">这次认识了这些文件</string>
+    <string name="result_indexed_desc">已按类型整理进本地索引，可以继续查看和搜索</string>
+    <string name="result_action">帮我收进树洞 · %1$s</string>
+    <string name="result_empty_title">小窝已经很整齐啦</string>
+    <string name="result_empty_desc">小松没活干了～</string>
+
+    <!-- P-04 存储空间分析 -->
+    <string name="storage_title">粮仓</string>
+    <string name="storage_stored_of">已存 %1$s / 共 %2$s</string>
+    <string name="storage_estimate">小松估计能整理出 %1$s</string>
+    <string name="storage_estimate_action">去看看</string>
+    <string name="storage_indexed">小松已经认识了 %1$s 的文件</string>
+    <string name="storage_rescan_action">重新巡视</string>
+    <string name="storage_unreachable">够不着的部分</string>
+    <string name="storage_unreachable_desc">这里是系统和各个应用自己收着的东西，小松够不着，也不建议动它。</string>
+
+    <!-- 分类名（§3.3 / §12.2） -->
+    <string name="cat_image">图片</string>
+    <string name="cat_video">视频</string>
+    <string name="cat_audio">音频</string>
+    <string name="cat_doc">文档</string>
+    <string name="cat_apk">安装包</string>
+    <string name="cat_archive">压缩包</string>
+    <string name="cat_app">应用</string>
+    <string name="cat_other">其他</string>
+    <string name="category_filter_camera">相机</string>
+    <string name="category_filter_screenshot">截图</string>
+    <string name="category_filter_download">下载</string>
+    <string name="category_filter_wechat">微信</string>
+
+    <!-- P-05 巨型松果（大文件） -->
+    <string name="tidy_bigfile_title">巨型松果</string>
+    <string name="tidy_bigfile_summary">%1$s 颗大松果，一共 %2$s</string>
+    <plurals name="tidy_bigfile_count">
+        <item quantity="other">%1$s 颗大松果</item>
+    </plurals>
+    <string name="tidy_bigfile_biggest">最大的那颗有 %1$s</string>
+    <string name="bigfile_filter_100">大于 100 MB</string>
+    <string name="bigfile_filter_500">大于 500 MB</string>
+    <string name="bigfile_filter_1024">大于 1 GB</string>
+    <string name="tidy_bigfile_empty_title">没有特别大的松果</string>
+    <string name="tidy_bigfile_empty_desc">小窝里都是些小东西</string>
+
+    <!-- P-06 分类文件列表 -->
+    <string name="pantry_group_today">今天</string>
+    <string name="pantry_group_week">本周</string>
+    <string name="pantry_group_month">本月</string>
+    <string name="pantry_group_earlier">更早</string>
+    <string name="pantry_group_last_year">去年</string>
+    <string name="pantry_sub_camera">相机</string>
+    <string name="pantry_sub_screenshot">截图</string>
+    <string name="pantry_sub_download">下载</string>
+    <string name="pantry_sub_wechat">微信</string>
+    <string name="pantry_empty_title">这个抽屉是空的</string>
+    <string name="pantry_empty_desc">换个抽屉找找？</string>
+
+    <!-- P-07 目录浏览 -->
+    <string name="pantry_browse_title">储藏室</string>
+    <string name="pantry_shortcut_download">下载</string>
+    <string name="pantry_shortcut_album">相册</string>
+    <string name="pantry_shortcut_doc">文档</string>
+    <string name="pantry_shortcut_wechat">微信</string>
+    <plurals name="pantry_folder_items">
+        <item quantity="other">%1$s 项</item>
+    </plurals>
+    <string name="pantry_locked_folder">这个抽屉小松打不开</string>
+    <string name="pantry_new_folder">新建文件夹</string>
+    <string name="pantry_new_folder_title">新建文件夹</string>
+    <string name="pantry_new_folder_hint">文件夹名称</string>
+
+    <!-- P-08 搜索 -->
+    <string name="pantry_search_hint">找找看…</string>
+    <string name="pantry_search_start_title">想找哪颗松果？</string>
+    <string name="pantry_search_start_desc">输入文件名，小松会从真实文件索引里帮你寻找。</string>
+    <string name="pantry_search_cancel">取消</string>
+    <string name="pantry_search_recent">最近找过</string>
+    <string name="pantry_search_clear">清空</string>
+    <plurals name="pantry_search_found">
+        <item quantity="other">找到 %1$s 颗松果</item>
+    </plurals>
+    <string name="pantry_search_filter_size">大小</string>
+    <string name="pantry_search_filter_time">时间</string>
+    <string name="pantry_search_empty_title">没找到这颗松果</string>
+    <string name="pantry_search_empty_desc">换个词试试？</string>
+
+    <!-- P-09 移动/复制目标选择 -->
+    <string name="pantry_move_title">把 %1$s 样东西放到哪儿</string>
+    <string name="pantry_copy_title">复制 %1$s 项到哪儿</string>
+    <string name="pantry_move_space">剩余空间 %1$s · 需要 %2$s</string>
+    <string name="pantry_move_space_short">空间不太够，还差 %1$s</string>
+    <string name="pantry_move_confirm">就放这儿</string>
+    <string name="pantry_copy_confirm">复制到这里</string>
+    <string name="pantry_move_empty_title">这儿还没有小抽屉</string>
+    <string name="pantry_move_empty_desc">就放在这一层也可以</string>
+    <string name="pantry_conflict_title">有重名的东西</string>
+    <string name="pantry_conflict_skip">跳过</string>
+    <string name="pantry_conflict_replace">替换</string>
+    <string name="pantry_conflict_keep_both">两个都留</string>
+    <string name="pantry_conflict_remember">以后都这样</string>
+
+    <!-- P-10 待拆的礼物盒（APK） -->
+    <string name="tidy_apk_title">待拆的礼物盒</string>
+    <string name="tidy_apk_summary">%1$s 个礼物盒，占 %2$s</string>
+    <string name="tidy_apk_summary_sub">其中 %1$s 个已经拆过啦</string>
+    <string name="tidy_apk_group_safe">可以删</string>
+    <string name="tidy_apk_group_review">你决定</string>
+    <string name="tidy_apk_group_broken">已损坏</string>
+    <string name="tidy_apk_tag_same">已装同版本</string>
+    <string name="tidy_apk_tag_newer">已装更新版</string>
+    <string name="tidy_apk_tag_not_installed">未安装</string>
+    <string name="tidy_apk_tag_broken">打不开</string>
+    <string name="tidy_apk_tag_archive_newer">安装包较新</string>
+    <string name="tidy_apk_tag_archive_older">已装更新版</string>
+    <string name="tidy_apk_tag_unknown">安装状态未知</string>
+    <string name="tidy_apk_status_limited">当前版本只能识别安装包，无法判断是否已安装</string>
+    <string name="tidy_apk_action">帮我删掉可以删的 · %1$s</string>
+    <string name="tidy_apk_empty_title">没有待拆的礼物盒</string>
+    <string name="tidy_apk_empty_desc">收到的都拆完啦</string>
+    <string name="snack_install_unavailable">暂时无法交给系统安装</string>
+
+    <!-- P-11 冬眠的伙伴（不常用 App） -->
+    <string name="tidy_hibernate_title">冬眠的伙伴</string>
+    <string name="tidy_hibernate_summary">有 %1$s 个伙伴在冬眠</string>
+    <string name="tidy_hibernate_summary_sub">一共占了 %1$s</string>
+    <string name="tidy_hibernate_group_deep">睡得很沉 · 90 天以上</string>
+    <string name="tidy_hibernate_group_light">打盹中 · 30–89 天</string>
+    <string name="tidy_hibernate_group_occasional">偶尔醒 · 7–29 天</string>
+    <string name="tidy_hibernate_slept">已经睡了 %1$s 天</string>
+    <string name="tidy_hibernate_perm_title">小松需要看一眼使用记录</string>
+    <string name="tidy_hibernate_perm_desc">才知道哪些伙伴在冬眠</string>
+    <string name="tidy_hibernate_empty_title">没有冬眠的伙伴</string>
+    <string name="tidy_hibernate_empty_desc">最近大家都挺活跃</string>
+    <string name="snack_uninstall_unavailable">暂时无法打开系统卸载页面</string>
+
+    <!-- P-12 双胞胎松果（重复） -->
+    <string name="tidy_dup_title">双胞胎松果</string>
+    <string name="tidy_dup_smart_select">智能选择</string>
+    <string name="tidy_dup_summary">%1$s 组一模一样的，能省 %2$s</string>
+    <string name="tidy_dup_group_head">%1$s 个一样 · 每个 %2$s</string>
+    <string name="tidy_dup_keep_one">总得留一颗吧～</string>
+    <string name="tidy_dup_badge_keep">建议留这个</string>
+    <string name="tidy_dup_tab_image">图片</string>
+    <string name="tidy_dup_tab_video">视频</string>
+    <string name="tidy_dup_tab_file">文件</string>
+    <string name="tidy_dup_empty_title">没有重复的松果</string>
+    <string name="tidy_dup_empty_desc">很整齐～</string>
+    <string name="analysis_preparing">正在准备本地分析…</string>
+    <string name="analysis_progress">已分析 %1$s / %2$s</string>
+
+    <!-- P-13 长得像的照片 -->
+    <string name="tidy_similar_title">长得像的照片</string>
+    <string name="tidy_similar_auto_select">按建议选</string>
+    <string name="tidy_similar_level">相似程度</string>
+    <string name="tidy_similar_strict">严格</string>
+    <string name="tidy_similar_normal">标准</string>
+    <string name="tidy_similar_loose">宽松</string>
+    <plurals name="tidy_similar_summary">
+        <item quantity="other">%1$s 组长得像的</item>
+    </plurals>
+    <string name="tidy_similar_group_burst">连拍 %1$s 张 · %2$s</string>
+    <string name="tidy_similar_reason_sharp">最清晰</string>
+    <string name="tidy_similar_reason_res">分辨率最高</string>
+    <string name="tidy_similar_reason_smile">有笑脸</string>
+    <string name="tidy_similar_compare">对比看看</string>
+    <string name="tidy_similar_compare_title">照片对比</string>
+    <string name="tidy_similar_empty_title">没有长得像的照片</string>
+    <string name="tidy_similar_empty_desc">每张都独一无二</string>
+
+    <!-- P-14 空壳松果 / 空抽屉 -->
+    <string name="tidy_empty_title">空壳松果</string>
+    <string name="tidy_empty_tab_file">空壳松果</string>
+    <string name="tidy_empty_tab_dir">空抽屉</string>
+    <string name="tidy_empty_summary">%1$s 个是空的，摇起来沙沙响</string>
+    <string name="tidy_empty_dir_summary">%1$s 个抽屉里什么都没有</string>
+    <string name="tidy_empty_zero_byte">0 字节</string>
+    <string name="tidy_empty_nested">里面还套着 %1$s 层空抽屉</string>
+    <string name="tidy_empty_none_title">没有空壳</string>
+    <string name="tidy_empty_none_desc">每颗松果都是满的</string>
+
+    <!-- P-15 快递箱整理（下载清理） -->
+    <string name="tidy_download_title">快递箱</string>
+    <string name="tidy_download_summary">门口堆了 %1$s 个快递箱，占 %2$s</string>
+    <string name="tidy_download_group_old">建议整理 · 90 天以上</string>
+    <string name="tidy_download_group_installed">放了一阵 · 30–89 天</string>
+    <string name="tidy_download_group_recent">最近才到</string>
+    <string name="tidy_download_from">来自 %1$s</string>
+    <string name="tidy_download_location">位于 %1$s</string>
+    <string name="tidy_download_kept_days">放了 %1$s 天</string>
+    <string name="tidy_download_empty_title">门口很干净</string>
+    <string name="tidy_download_empty_desc">没有堆着的快递箱</string>
+
+    <!-- P-16 树洞（回收站） -->
+    <string name="burrow_hollow_title">树洞</string>
+    <string name="burrow_hollow_empty_all">全部倒掉</string>
+    <string name="burrow_hollow_summary">树洞里有 %1$s 样东西，占 %2$s</string>
+    <string name="burrow_hollow_auto_clear">30 天后会自动消失</string>
+    <string name="burrow_hollow_deleted_at">%1$s删的</string>
+    <string name="burrow_hollow_origin">原来在 %1$s</string>
+    <plurals name="burrow_hollow_expire_days">
+        <item quantity="other">还有 %1$s 天</item>
+    </plurals>
+    <string name="burrow_hollow_empty_title">树洞空空的</string>
+    <string name="burrow_hollow_empty_desc">删掉的东西会先落在这里</string>
+    <string name="burrow_hollow_purge_title">真的要全部倒掉吗</string>
+    <string name="burrow_hollow_purge_desc">树洞里的东西会随风散掉，找不回来了</string>
+
+    <!-- P-17 小松的建议（智能推荐） -->
+    <string name="nest_picks_title">小松的建议</string>
+    <string name="nest_picks_summary">小松挑了 %1$s 件事，一共能省 %2$s</string>
+    <string name="nest_picks_reason">为什么这么建议</string>
+    <string name="nest_picks_safe">可以放心删</string>
+    <string name="nest_picks_review">看看再说</string>
+    <string name="nest_picks_do_all">都听你的 · %1$s</string>
+    <string name="nest_picks_ignore">这条不用提了</string>
+    <string name="nest_picks_empty_title">暂时没有建议</string>
+    <string name="nest_picks_empty_desc">小窝挺整齐，小松先去打个盹</string>
+    <string name="pick_reason_apk">装过了，盒子留着也没用</string>
+    <string name="pick_reason_dup">一模一样的留一份就够</string>
+    <string name="pick_reason_download">门口放了三个月没动过</string>
+    <string name="pick_reason_hibernate">很久没打开，但里面可能有你的东西</string>
+    <string name="pick_reason_bigfile">大是大，说不定还要看</string>
+    <string name="pick_reason_empty">里面什么也没有，可以安心收走</string>
+
+    <!-- P-18 存储趋势 -->
+    <string name="burrow_trend_title">小窝的变化</string>
+    <string name="burrow_trend_range_week">近 7 天</string>
+    <string name="burrow_trend_range_month">近 30 天</string>
+    <string name="burrow_trend_range_quarter">近 90 天</string>
+    <string name="burrow_trend_delta_up">比上周多存了 %1$s</string>
+    <string name="burrow_trend_delta_down">比上周少存了 %1$s</string>
+    <string name="burrow_trend_forecast">照这个速度，%1$s 天后小窝会满</string>
+    <string name="burrow_trend_grower">长得最快的</string>
+    <string name="burrow_trend_delta_range_up">这段时间多存了 %1$s</string>
+    <string name="burrow_trend_delta_range_down">这段时间整理掉了 %1$s</string>
+    <string name="burrow_trend_forecast_stable">照现在的变化速度，小窝暂时不会装满</string>
+    <string name="burrow_trend_insufficient_title">小松才开始记账</string>
+    <string name="burrow_trend_insufficient_desc">至少记录 3 天后，就能看见真实变化啦</string>
+
+    <!-- P-19 App 占用分析 -->
+    <string name="tidy_appusage_title">谁占得最多</string>
+    <string name="tidy_appusage_summary">%1$s 个应用一共占了 %2$s</string>
+    <string name="tidy_appusage_app">应用本身</string>
+    <string name="tidy_appusage_data">存下来的东西</string>
+    <string name="tidy_appusage_cache">碎屑</string>
+    <string name="tidy_appusage_clear_cache">扫掉碎屑</string>
+    <string name="tidy_appusage_open_settings">去系统里看看</string>
+    <string name="tidy_appusage_empty_title">还没数出来</string>
+    <string name="tidy_appusage_empty_desc">小松没看到能统计的应用</string>
+    <string name="tidy_appusage_perm_title">开启使用记录后才能统计</string>
+    <string name="tidy_appusage_perm_desc">数据只在这台手机上读取，不会上传</string>
+    <string name="tidy_appusage_last_used">上次打开：%1$s</string>
+
+    <!-- P-20 打包好的松果袋（压缩包） -->
+    <string name="pantry_archive_title">打包好的松果袋</string>
+    <string name="pantry_archive_summary">%1$s 个袋子，一共 %2$s</string>
+    <string name="pantry_archive_extract">拆开看看</string>
+    <string name="pantry_archive_extract_here">就在这儿拆</string>
+    <string name="pantry_archive_extract_new">拆到新抽屉</string>
+    <string name="pantry_archive_create">打个包</string>
+    <string name="pantry_archive_encrypted">上了锁</string>
+    <string name="pantry_archive_password_hint">输入密码</string>
+    <string name="pantry_archive_password_title">这个松果袋上了锁</string>
+    <string name="pantry_archive_password_desc">输入“%1$s”的密码后再拆开</string>
+    <string name="pantry_archive_password_required">需要密码才能拆开这个压缩包</string>
+    <string name="pantry_archive_password_wrong">密码不对，压缩包没有被改动</string>
+    <string name="pantry_archive_pack_options">给松果袋系好绳结</string>
+    <string name="pantry_archive_pack_selected">已选 %1$s 个文件</string>
+    <string name="pantry_archive_pack_format">格式</string>
+    <string name="pantry_archive_pack_compression">压缩强度</string>
+    <string name="pantry_archive_pack_fast">更快</string>
+    <string name="pantry_archive_pack_balanced">均衡</string>
+    <string name="pantry_archive_pack_smallest">更小</string>
+    <string name="pantry_archive_pack_password_optional">密码（可选，AES-256）</string>
+    <string name="pantry_archive_pack_password_empty">不填则不加密</string>
+    <string name="pantry_archive_pack_7z_no_password">当前仅支持创建不加密的 7Z；需要密码时请选择 ZIP</string>
+    <string name="pantry_archive_pack_choose_destination">选好保存位置</string>
+    <string name="pantry_archive_pack_success">%1$s 个文件已经装进松果袋</string>
+    <string name="pantry_archive_pack_read_failed">有文件无法读取，松果袋没有被保留</string>
+    <string name="pantry_archive_pack_unsupported">这个打包组合暂不支持</string>
+    <string name="pantry_archive_extract_confirm_desc">会拆到同目录的新文件夹“%1$s”，原压缩包会保留</string>
+    <string name="pantry_archive_extract_success">%1$s 项已经拆到新文件夹</string>
+    <string name="pantry_archive_extract_permission">当前来源不能直接写入，请先授权压缩包所在目录</string>
+    <string name="pantry_archive_extract_space">剩余空间不够，暂时不能拆开这个压缩包</string>
+    <string name="pantry_archive_extract_unsupported">这个压缩包暂不支持安全解压，文件没有被改动</string>
+    <string name="pantry_archive_contents_title">“%1$s”里面</string>
+    <string name="pantry_archive_contents_empty">这个压缩包里没有可展示的条目</string>
+    <string name="pantry_archive_contents_truncated">条目较多，目前展示前 %1$s 项</string>
+    <string name="pantry_archive_entry_folder">文件夹</string>
+    <string name="pantry_archive_extract_all">全部拆到新抽屉</string>
+    <plurals name="pantry_archive_entries">
+        <item quantity="other">里面有 %1$s 样东西</item>
+    </plurals>
+    <string name="pantry_archive_empty_title">还没有松果袋</string>
+    <string name="pantry_archive_empty_desc">打好包的东西会放在这儿</string>
+
+    <!-- P-21 秘密树洞（隐私空间） -->
+    <string name="burrow_secret_title">秘密树洞</string>
+    <string name="burrow_secret_hint">输入 6 位密码</string>
+    <string name="burrow_secret_wrong">不对呀，再想想</string>
+    <string name="burrow_secret_fingerprint">用指纹开</string>
+    <string name="burrow_secret_move_in">移入</string>
+    <string name="burrow_secret_move_out_one">移出到文件夹</string>
+    <string name="burrow_secret_item_summary">%1$s · %2$s</string>
+    <string name="burrow_secret_item_added">加入于 %1$s</string>
+    <string name="burrow_secret_item_unknown_type">未知类型</string>
+    <string name="burrow_secret_empty_title">秘密树洞是空的</string>
+    <string name="burrow_secret_empty_desc">只有你能看见这里</string>
+    <string name="burrow_secret_setup_title">先给树洞配一把钥匙</string>
+    <string name="burrow_secret_setup_desc">设置独立的 6 位密码。密码和文件都只留在这台手机上。</string>
+    <string name="burrow_secret_setup_warning">请记住密码：它无法找回。卸载 App 后，树洞里的文件也会被清除。</string>
+    <string name="burrow_secret_setup_action">我知道了，设置密码</string>
+    <string name="burrow_secret_setup_create">输入新的 6 位密码</string>
+    <string name="burrow_secret_setup_confirm">再输入一次确认</string>
+    <string name="burrow_secret_setup_mismatch">两次输入不一样，请重新设置</string>
+    <string name="burrow_secret_wrong_remaining">密码不对，还可尝试 %1$s 次</string>
+    <string name="burrow_secret_locked_wait">尝试次数太多，请稍后再试</string>
+    <string name="burrow_secret_locked_seconds">请等待 %1$s 秒</string>
+    <string name="burrow_secret_biometric_title">打开秘密树洞</string>
+    <string name="burrow_secret_biometric_unavailable">当前无法使用生物识别，请输入密码</string>
+    <string name="burrow_secret_move_out_count">移出 %1$s 项</string>
+    <string name="burrow_secret_import_success">%1$s 项已加密移入秘密树洞</string>
+    <string name="burrow_secret_import_retained">%1$s 项已加密；其中 %2$s 个原文件无法自动删除，请手动确认</string>
+    <string name="burrow_secret_move_out_success">%1$s 项已解密移出秘密树洞</string>
+
+    <!-- P-22 权限说明 -->
+    <string name="perm_title">小松想看看你的小窝</string>
+    <string name="perm_desc">要帮你整理，小松得先知道里面都放了些什么</string>
+    <string name="perm_promise_1">只在你的手机上看，不上传</string>
+    <string name="perm_promise_2">不看内容，只看大小和名字</string>
+    <string name="perm_promise_3">随时可以在设置里关掉</string>
+    <string name="perm_why">为什么需要这个权限？</string>
+    <string name="perm_why_detail">小松要统计每个文件的大小、类型和修改时间，才能算出哪些能整理。这些信息只在你的手机里算，不会离开设备。</string>
+    <string name="perm_partial">只授权部分目录</string>
+    <string name="perm_saf_title">选一个文件夹给小松看看</string>
+    <string name="perm_saf_desc">小松只会看你选的那个文件夹</string>
+    <string name="perm_granted_title">已经可以开始整理啦</string>
+    <string name="perm_granted_desc">授权已生效，你随时可以回到这里查看</string>
+    <string name="perm_grant_failed">没有拿到授权，请重新选择</string>
+
+    <!-- P-23 首次启动引导 -->
+    <string name="onboard_1_title">你好呀，我是小松</string>
+    <string name="onboard_1_desc">我帮你打理手机里的小窝</string>
+    <string name="onboard_2_title">照片、视频、文件</string>
+    <string name="onboard_2_desc">我会一样样收拾整齐</string>
+    <string name="onboard_3_title">重复的、用不上的</string>
+    <string name="onboard_3_desc">我挑出来给你看，删不删你说了算</string>
+    <string name="onboard_next">下一步</string>
+    <string name="onboard_start">那就开始吧</string>
+    <string name="onboard_permission_action">继续设置访问权限</string>
+    <string name="onboard_skip">跳过</string>
+    <string name="onboard_save_failed">没有保存成功，请再试一次</string>
+
+    <!-- P-24 整理首页（Tab 落地页） -->
+    <string name="tidy_home_summary">这一趟能整理出 %1$s</string>
+    <plurals name="tidy_home_summary_sub">
+        <item quantity="other">小松在 %1$s 处找到了东西</item>
+    </plurals>
+    <string name="tidy_home_sec_main">先看这些</string>
+    <string name="tidy_home_sec_more">顺手也看看</string>
+
+    <!-- P-25 储藏室首页（Tab 落地页） -->
+    <string name="pantry_home_sec_type">按类型找</string>
+    <string name="pantry_home_sec_other">换个方式找</string>
+    <string name="pantry_home_browse">一层层翻</string>
+    <string name="pantry_home_archive">松果袋管理</string>
+    <string name="pantry_archive_formats">ZIP / 7Z 压缩包</string>
+
+    <!-- P-26 松鼠洞首页（Tab 落地页） -->
+    <string name="burrow_home_sec_keep">小松的收纳</string>
+    <string name="burrow_home_hollow_summary">%1$s · %2$s</string>
+    <string name="burrow_home_sec_settings">小窝设置</string>
+    <string name="burrow_home_sec_about">关于</string>
+    <string name="burrow_home_secret_locked">已上锁</string>
+    <string name="burrow_home_trend">小窝的变化</string>
+    <string name="burrow_home_trend_delta">比上周 +%1$s</string>
+    <string name="burrow_home_font">字体大小</string>
+    <string name="burrow_home_font_small">小一点</string>
+    <string name="burrow_home_font_standard">标准</string>
+    <string name="burrow_home_font_large">大一点</string>
+    <string name="burrow_home_theme">外观</string>
+    <string name="burrow_home_theme_system">跟随系统</string>
+    <string name="burrow_home_theme_light">浅色</string>
+    <string name="burrow_home_theme_dark">深色</string>
+    <string name="burrow_home_language">语言</string>
+    <string name="burrow_home_language_zh">简体中文</string>
+    <string name="burrow_home_language_en">English</string>
+    <string name="burrow_home_language_system">跟随系统</string>
+    <string name="burrow_home_reduce_motion">少一些动画</string>
+    <string name="burrow_home_permission">小松能看到什么</string>
+    <string name="burrow_home_about">关于小松</string>
+    <string name="burrow_home_about_desc">松果小窝会在设备本地完成文件扫描、分类和分析，不上传你的文件内容。你始终可以决定哪些内容要整理。</string>
+    <string name="burrow_home_version">版本 %1$s</string>
+
+    <!-- 弹窗 / Snackbar -->
+    <string name="dialog_delete_title">送进树洞？</string>
+    <string name="dialog_delete_desc">%1$s 样东西会先放进树洞，30 天内还能捡回来</string>
+    <string name="dialog_delete_forever_title">让它随风去吧？</string>
+    <string name="dialog_delete_forever_desc">删掉就找不回来啦</string>
+    <string name="snack_deleted">%1$s 样东西落进树洞了</string>
+    <string name="snack_restored">%1$s 样东西回来了</string>
+    <string name="snack_purged">已彻底清除 %1$s 项</string>
+    <string name="snack_operation_failed">这次操作没有完成，请稍后再试</string>
+    <string name="snack_no_app_to_open">没有找到可以打开它的应用</string>
+    <string name="snack_renamed">名称已更新</string>
+    <string name="snack_invalid_name">这个名称不能使用</string>
+    <string name="snack_name_conflict">这里已经有同名内容</string>
+    <string name="snack_transfer_done">已完成 %1$s 项</string>
+    <string name="snack_transfer_partial">完成 %1$s 项，跳过 %2$s 项</string>
+    <string name="snack_transfer_with_failures">完成 %1$s 项，跳过 %2$s 项，失败 %3$s 项</string>
+    <string name="snack_folder_created">文件夹已创建</string>
+    <string name="snack_transfer_cancelled">操作已取消，已完成的部分会保留</string>
+    <string name="transfer_progress_title">正在处理 %1$s</string>
+    <string name="transfer_progress_items">已完成 %1$s / %2$s</string>
+    <string name="common_open">打开</string>
+    <string name="snack_moved">搬好啦</string>
+    <string name="snack_copied">复制好啦</string>
+    <string name="snack_cache_cleared">碎屑扫干净了</string>
+
+    <!-- 空态（§6.12） -->
+    <string name="empty_error_title">出了点小状况</string>
+    <string name="empty_error_desc">小松被自己的尾巴绊了一下</string>
+    <string name="empty_error_action">再试一次</string>
+
+    <!-- 无障碍（§12.7 a11y_ 前缀） -->
+    <string name="a11y_nav_nest">小窝，第 1 项，共 4 项</string>
+    <string name="a11y_nav_tidy">整理，第 2 项，共 4 项</string>
+    <string name="a11y_nav_pantry">储藏室，第 3 项，共 4 项</string>
+    <string name="a11y_nav_burrow">松鼠洞，第 4 项，共 4 项</string>
+    <string name="a11y_back">返回上一页</string>
+    <string name="a11y_back_to_top">回到顶部</string>
+    <string name="a11y_more_actions">更多操作</string>
+    <string name="a11y_checkbox_checked">已选中</string>
+    <string name="a11y_checkbox_unchecked">未选中</string>
+    <string name="a11y_granary">已使用 %1$s，共 %2$s</string>
+    <string name="a11y_mascot">小松</string>
+
+    <!-- 以下不来自 web 字典：App 名与骨架期自检面板 -->
+    <string name="app_name">松果小窝</string>
+    <string name="burrow_skeleton_title">骨架自检</string>
+    <string name="burrow_theme_label">主题</string>
+    <string name="burrow_theme_system">跟随系统</string>
+    <string name="burrow_theme_light">浅色</string>
+    <string name="burrow_theme_dark">深色</string>
+    <string name="burrow_language_label">语言</string>
+    <string name="burrow_language_system">跟随系统</string>
+    <string name="burrow_language_zh">简体中文</string>
+    <string name="burrow_language_en">English</string>
+    <string name="burrow_motion_label">减弱动效</string>
+    <string name="burrow_capability_label">当前包的能力</string>
+    <string name="burrow_capability_market">发行渠道：%1$s</string>
+    <string name="burrow_capability_arbitrary_dir">可浏览任意目录</string>
+    <string name="burrow_capability_android_data">可读 Android/data</string>
+    <string name="burrow_capability_silent_delete">删除无需系统弹窗</string>
+    <string name="burrow_capacity_sample">容量排版示例</string>
+    <string name="tidy_placeholder_title">还没开始整理</string>
+    <string name="tidy_placeholder_desc">巨型松果、双胞胎松果都会挂在这里</string>
+    <string name="pantry_placeholder_title">储藏室是空的</string>
+    <string name="pantry_placeholder_desc">分类、目录浏览和搜索会放在这一层</string>
+    <string name="burrow_placeholder_title">树洞还没挖好</string>
+    <string name="burrow_placeholder_desc">回收站、秘密树洞和设置都在这里</string>
+    <string name="scan_notification_channel">小窝巡视</string>
+    <string name="scan_notification_title">小松正在巡视小窝</string>
+    <string name="scan_notification_desc">正在整理文件索引，完成后就能查看真实统计</string>
+</resources>
